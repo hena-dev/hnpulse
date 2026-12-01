@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-11-29T21:34:31.697Z",
-  "dataAsOf": "2026-11-28",
+  "lastUpdated": "2026-12-01T04:27:40.408Z",
+  "dataAsOf": "2026-11-30",
   "windowStart": "2023-01-01",
-  "windowEnd": "2026-11-28",
-  "kpisFile": "/data/kpis.5f88cc5.json",
-  "buildSha": "624cafcd5f821076a421cd4901bce835f0b969d7",
+  "windowEnd": "2026-11-30",
+  "kpisFile": "/data/kpis.5ae8663.json",
+  "buildSha": "a79f58b512652cfe6694f33e46250a70f5b250f9",
   "pipelineVersion": "1.1.0",
   "dataSources": [
     "bigquery",
     "hacker-news-api"
   ],
   "stabilizationDays": 7,
-  "provisionalFrom": "2026-11-22",
+  "provisionalFrom": "2026-11-24",
   "snapshots": {
     "first": "2025-01-01",
-    "finalThrough": "2026-11-21",
-    "last": "2026-11-28"
+    "finalThrough": "2026-11-23",
+    "last": "2026-11-30"
   }
 }
