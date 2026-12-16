@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-12-16T06:54:08.721Z",
+  "lastUpdated": "2026-12-16T22:03:27.307Z",
   "dataAsOf": "2026-12-15",
   "windowStart": "2023-01-01",
   "windowEnd": "2026-12-15",
-  "kpisFile": "/data/kpis.c7db5ca.json",
-  "buildSha": "3c2ed96a6454242418cb8f2a92f334f60fc30f79",
+  "kpisFile": "/data/kpis.60b01d5.json",
+  "buildSha": "79cc6ce02d48a1810f0b4dce5a5aab041c2cfca5",
   "pipelineVersion": "1.1.0",
   "dataSources": [
     "hacker-news-api"
